@@ -1,0 +1,16 @@
+[project]
+name = "langchain-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "grok>=6.2",
+    "langchain>=1.2.15",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.28",
+    "langchain-ollama>=1.1.0",
+    "pypdf>=6.10.2",
+    "wikipedia>=1.4.0",
+]
